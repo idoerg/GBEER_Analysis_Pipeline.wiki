@@ -3,9 +3,7 @@
 **Download and filter bacterial genomes:**
 
 1. We download all the available bacterial genomes from the NCBI website. The ftp link for that is ~~ftp://ftp.ncbi.nlm.nih.gov/genomes/Bacteria/all.gbk.tar.gz~~
-
-[ftp://ftp.ncbi.nih.gov/genomes/archive/old_refseq/Bacteria/all.gbk.tar.gz]
-(ftp://ftp.ncbi.nih.gov/genomes/archive/old_refseq/Bacteria/all.gbk.tar.gz)
+ftp://ftp.ncbi.nih.gov/genomes/archive/old_refseq/Bacteria/all.gbk.tar.gz
 (GenBank FTP changed their setup. For now, use the old RefSeq).
 
 2. After downloading all the genomes, we filter out the bacterial genomes which have more than one chromosome files. For the time being we are not considering those genomes for our analysis. In the same step, we filtered out the plasmid files from our genomes data. For carrying out this step we use the **“filtering_genomes_with_multiple_chr_file.py”** python script. This script takes the complete location of the genomic data folder as the argument. Sample command is **“./filtering_genomes_with_multiple_chr_file.py /home/jain/genomes_folder”**
