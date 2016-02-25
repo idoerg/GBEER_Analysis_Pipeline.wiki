@@ -3,6 +3,7 @@
 **Download and filter bacterial genomes:**
 
 1. We download all the available bacterial genomes from the NCBI website. The ftp link for that is ~~ftp://ftp.ncbi.nlm.nih.gov/genomes/Bacteria/all.gbk.tar.gz~~
+
 [ftp://ftp.ncbi.nih.gov/genomes/archive/old_refseq/Bacteria/all.gbk.tar.gz]
 (ftp://ftp.ncbi.nih.gov/genomes/archive/old_refseq/Bacteria/all.gbk.tar.gz)
 (GenBank FTP changed their setup. For now, use the old RefSeq).
