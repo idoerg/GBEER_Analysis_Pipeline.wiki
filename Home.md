@@ -11,6 +11,7 @@ ftp://ftp.ncbi.nih.gov/genomes/archive/old_refseq/Bacteria/all.gbk.tar.gz
 **Download and map bacterial families from PATRIC to local database:**
 
 1. We download the list of bacterial species in a family with their accession number from [PATRIC database](https://www.patricbrc.org/). The downloaded data is in the file “GenomeFinder.txt” which is in tab-delimited format.
+For this study, we use the B.Subtilis family.
 2. After that, we filtered out the species which have complete genomes sequence by checking their genbank accession numbers. We mapped those genomes with our local filtered genome databank using their accession numbers. The strains are also filtered out in this step and the filtered genome databank of the given family is stored. For this step, we use the **“list_of_species_from_patric.py”** python script. This script takes the complete location of the GenomeFinder.txt file, bacterial genomes folder and the output folder for storing filtered family genomes. Sample command is “**./list_of_species_from_patric.py /home/jain/Gram_Positive_Bacteria_Study/Firmicutes/GenomeFinder.txt /home/jain/genomes_folder/ /home/jain/family_genome_folder/**”
 
 **Download and filter operon dataset:**
